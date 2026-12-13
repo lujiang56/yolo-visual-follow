@@ -25,3 +25,7 @@ records/
 data/
 samples/
 *.log
+
+# pytest
+.pytest_cache/
+pytest-cache-files-*/
