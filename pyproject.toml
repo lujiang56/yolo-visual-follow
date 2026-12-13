@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yolo-visual-follow"
+version = "2.0.0"
+description = "YOLOv5 实时屏幕目标检测与视觉跟随（机器学习课程设计）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "AGPL-3.0" }
+authors = [{ name = "李远博", email = "2135787863@qq.com" }]
+keywords = ["yolov5", "object-detection", "screen-capture", "course-design"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+    "License :: OSI Approved :: GNU Affero General Public License v3",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "numpy>=1.23",
+    "opencv-python>=4.8",
+    "mss>=9.0",
+    "pynput>=1.7",
+    "Pillow>=9.0",
+    "requests>=2.28",
+    "PyYAML>=6.0",
+    "tqdm>=4.64",
+    "psutil>=5.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+plot = ["matplotlib>=3.5", "seaborn>=0.11", "scipy>=1.7", "pandas>=1.5"]
+
+[project.scripts]
+visual-follow = "app.runner:main"
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

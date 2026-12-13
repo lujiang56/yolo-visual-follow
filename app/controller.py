@@ -19,7 +19,6 @@ import random
 from dataclasses import dataclass, field
 
 _SEND_EVENT_MOVE = 0x0001  # relative move
-_INPUT_MOUSE = 0
 
 
 @dataclass
