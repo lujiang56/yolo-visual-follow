@@ -1,5 +1,7 @@
 # YOLOv5 实时视觉跟随（课程设计）
 
+![CI](https://github.com/lujiang56/yolo-visual-follow/actions/workflows/ci.yml/badge.svg)
+
 > 机器学习课程设计 —— 实时屏幕目标检测 + 视觉跟随控制。
 > 学号 3123004615 ｜ 李远博 ｜ 30 号
 >
@@ -175,7 +177,7 @@ python test1.py --dry-run
 
 ```powershell
 pip install -r requirements-dev.txt     # pytest
-python -m pytest tests -q               # 16 个用例
+python -m pytest tests -q               # 20 个用例（17 个单元 + 3 个需权重）
 # 或者不装 pytest：
 python tests/test_core.py
 python tests/test_pipeline.py           # 需要 weights/best.pt

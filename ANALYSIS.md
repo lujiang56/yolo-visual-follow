@@ -105,7 +105,7 @@ AIWatcher     # __init__ / start_listeners / mouse_move_logic / run
 | pynput 内联回调 | `app/hotkeys.py` | 独立状态机（鼠标/键盘互不干扰）、可退出、可停止 |
 | （无） | `app/overlay.py` | 框/标签/准星/HUD，录制与预览共用 |
 | （无） | `tools/benchmark.py` | 同进程对比新旧实现，输出 JSON |
-| （无） | `tests/` | 16 个用例 + 3 个需要权重的集成用例 |
+| （无） | `tests/` | 17 个单元用例 + 3 个需要权重的集成用例 |
 
 ---
 
@@ -174,7 +174,7 @@ runner exit code: 0 fps: 14.9
 ## 7. 交付清单
 
 - `app/`：7 个模块 + `__init__`，全部带 docstring 与类型注解
-- `tests/`：16 个单元用例 + 3 个集成用例，`pytest` 与"裸跑"两种入口
+- `tests/`：17 个单元用例 + 3 个集成用例，`pytest` 与"裸跑"两种入口
 - `tools/benchmark.py`：可复现的对比基准（支持 `--json`）
 - `docs/benchmark.json`：本次实测原始数据
 - `README.md`：安装、使用、参数表、原理图、实测数据、免责声明
